@@ -46,29 +46,6 @@ const SOCIALS = [
 // `until` hides a card by itself once the show's guest list has closed.
 const LINKS = [
   {
-    label: "RSVP · AIRE Miami",
-    sub: "THURSDAY NOV 12TH",
-    url: "/the-angels/aire-miami",
-    rsvp: true,
-    until: "2026-11-13T04:00:00-05:00",
-  },
-  // Our own Spazio guest-list page (Steven, 2026-11-12: «צריך כפתור גם לספאזיו
-  // לדף שלנו באתר»), the page the Spazio ad sends people to.
-  {
-    label: "RSVP · Spazio West Palm Beach",
-    sub: "SATURDAY NOV 14TH",
-    url: "/the-angels/spazio",
-    rsvp: true,
-    until: "2026-11-15T04:00:00-05:00",
-  },
-  {
-    label: "RSVP · Blind Barber Chicago",
-    sub: "SUNDAY NOV 15TH",
-    url: "/the-angels/chicago",
-    rsvp: true,
-    until: "2026-11-16T04:00:00-06:00",
-  },
-  {
     label: "Watch the angels live set - Canary Islands",
     url: "https://www.youtube.com/watch?v=sPArmZafsX8",
     thumbnail: "/images/angels/canary-set.jpg",
