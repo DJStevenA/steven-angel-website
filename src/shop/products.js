@@ -784,6 +784,618 @@ export const PRODUCTS = [
     ],
   },
 
+  // ═════════════════════════════════════════════════════════
+  // The 9 Bandcamp products that were missing from the shop (Steven, 4.12.2026:
+  // "כן תעלה את ה9 מוצרים לאתר"). Source: dropschoolfordjproduction.bandcamp.com.
+  // - Text follows Steven's own Bandcamp descriptions, typos fixed.
+  // - Channel counts, BPM and plugins were read from each .als, because several
+  //   Bandcamp numbers did not match the project (e.g. Drumcode says "no external
+  //   plugins" but uses Sylenth1). Bandcamp channel counts were left behind.
+  // - The file in R2 is the same package Bandcamp sold. Drumcode was a .rar and
+  //   was re-packed as .zip; Bibi and Indie Dance 2021 were folders, zipped as-is.
+  // - Prices follow the shop tiers (templates $19, packs $14); Fight For Your
+  //   Right keeps its Bandcamp $29.
+  // - No rating: none of them has reviews here yet.
+  // ═════════════════════════════════════════════════════════
+  {
+    id: "angels-fight-for-your-right",
+    slug: "afro-house-ableton-live-template-the-angels-fight-for-your-right-124-bpm-gm",
+    enabled: true,
+    type: "template",
+    name: "Fight For Your Right",
+    headline: "The Angels Masterclass Template · Afro House",
+    seoTitle: "Fight For Your Right: The Angels Afro House Ableton Live Template (124 BPM, Gm) | Steven Angel",
+    seoDescription:
+      "The Angels' Fight For Your Right as a full Ableton Live project. Beatport Afro House top 100, supported by Black Coffee and Solomun. 124 BPM, Gm, 37 audio + 13 MIDI channels, fully mixed and mastered.",
+    price: 29,
+    currency: "USD",
+    badge: null,
+    badgeColor: null,
+    genre: "Afro House",
+    daw: "Ableton Live",
+    bpm: 124,
+    musicalKey: "Gm",
+    description:
+      "The full Ableton Live project of The Angels' track Fight For Your Right, which reached the Beatport Afro House top 100, #50 on the iTunes Dance chart in Switzerland and #70 in Romania. The Angels' releases are played and supported by Black Coffee, Solomun, Roger Sanchez, Marco Carola, Hector Romero, Riva Starr, DJ Chus, Floyd Lavine, JEMIIE (Watergate), Pauza and Blond:ish. A great way to learn from a professional, commercially successful full production.",
+    shortDescription: "Ableton · 37 audio + 13 MIDI · mastering bus in the project",
+    keywords: [
+      "afro house ableton template",
+      "the angels ableton template",
+      "fight for your right ableton project",
+      "afro house project file",
+      "black coffee style ableton template",
+      "solomun style afro house template",
+      "beatport afro house template",
+      "afro house ableton live template",
+      "afro house masterclass template",
+      "premium ableton templates",
+    ],
+    features: [
+      "Full Ableton Live project of a charting release",
+      "37 audio channels + 13 MIDI channels",
+      "Drum one-shots",
+      "8 synth channel strips (lead, bass, pad, stab, sub)",
+      "Fully mixed & mastered, mastering bus in the project",
+    ],
+    image: "/shop/angels-fight-for-your-right-cover.webp",
+    previewVideoUrl: null,
+    audioUrl: "https://ghost-backend-production-adb6.up.railway.app/shop/media/audio/angels-fight-for-your-right.mp3",
+    dropboxPath:
+      "/Ghost Tracks templates sample packs/Dl BandCamp/The Angels - Fight For Your Right Project.zip",
+    fileSize: "199 MB",
+    specs: {
+      daw: "Ableton Live",
+      includes: [
+        "Ableton project file (made in Live 10)",
+        "37 audio channels",
+        "13 MIDI channels",
+        "Drum one-shots",
+        "8 synth channel strips (lead, bass, pad, stab, sub)",
+        "Mastering bus",
+        "Full track render (WAV + MP3)",
+      ],
+      notes: [
+        "Length 6:20 · 124 BPM · Gm",
+        "Plugins used: Serum, Sylenth1, FabFilter Pro-Q 3, Pro-C 2 and Pro-L 2, iZotope Ozone 7 Imager, Mastering The Mix Bassroom and Animate, Waves L3 UltraMaximizer, LinMB, SSL Comp, SSL EQ and S1 Imager, Polyverse Wider, Kickstart, Voxengo Audio Delay, Breverb 2, LFO Tool, Endless Smile, Sausage Fattener, Auto-Tune",
+      ],
+    },
+    seoTags: [
+      "Afro House Template",
+      "The Angels",
+      "Beatport Top 100",
+      "Black Coffee Supported",
+      "Masterclass Template",
+    ],
+  },
+
+  // ─────────────────────────────────────────────────────────
+  {
+    id: "trumpet-love",
+    slug: "afro-house-ableton-live-template-pablo-fierro-black-coffee-style-trumpet-love-120-bpm",
+    enabled: true,
+    type: "template",
+    name: "Trumpet Love",
+    headline: "Pablo Fierro / Black Coffee Style Afro House Template",
+    seoTitle: "Trumpet Love: Afro House Ableton Live Template (Pablo Fierro · Black Coffee Style) | Steven Angel",
+    seoDescription:
+      "Pablo Fierro / Black Coffee style Afro House Ableton Live project, Trumpet Love. 120 BPM, 21 audio + 4 MIDI channels, fully mixed and mastered, built on Ableton's native samples and presets.",
+    price: 19,
+    currency: "USD",
+    badge: null,
+    badgeColor: null,
+    genre: "Afro House",
+    daw: "Ableton Live",
+    bpm: 120,
+    musicalKey: null,
+    description:
+      "An Afro House Ableton Live template in the style of Pablo Fierro and Black Coffee. Start your track from a fully mixed and mastered project and see the inside of a professionally produced track: learn the secrets of the drums, bass and synths of this style. It also shows that when you choose the right samples and sounds, you can make a great production from Ableton's native samples and presets alone. Choosing wisely is key.",
+    shortDescription: "Ableton · 21 audio + 4 MIDI · fully mixed & mastered",
+    keywords: [
+      "afro house ableton template",
+      "pablo fierro style ableton template",
+      "black coffee style ableton template",
+      "afro house trumpet template",
+      "afro house project file",
+      "afro house ableton live template",
+      "premium ableton templates",
+    ],
+    features: [
+      "Full Ableton Live project",
+      "21 audio channels + 4 MIDI channels",
+      "Built on Ableton's native samples & presets",
+      "Fully mixed & mastered",
+    ],
+    image: "/shop/trumpet-love-cover.webp",
+    previewVideoUrl: null,
+    audioUrl: "https://ghost-backend-production-adb6.up.railway.app/shop/media/audio/trumpet-love.mp3",
+    dropboxPath:
+      "/Ghost Tracks templates sample packs/Dl BandCamp/Pablo Fierro Black Coffe Style Ableton-Trumpet Love.zip",
+    fileSize: "143 MB",
+    specs: {
+      daw: "Ableton Live",
+      includes: [
+        "Ableton project file (made in Live 10)",
+        "21 audio channels",
+        "4 MIDI channels",
+        "Full track render (WAV + MP3)",
+      ],
+      notes: [
+        "120 BPM",
+        "Two free plugins are used: Polyverse Wider and Voxengo Audio Delay",
+      ],
+    },
+    seoTags: [
+      "Afro House Template",
+      "Pablo Fierro Style",
+      "Black Coffee Style",
+      "Trumpet",
+      "120 BPM",
+    ],
+  },
+
+  // ─────────────────────────────────────────────────────────
+  {
+    id: "super-flu-mambo",
+    slug: "afro-house-ableton-live-template-super-flu-style-mambo-122-bpm",
+    enabled: true,
+    type: "template",
+    name: "Mambo",
+    headline: "Super Flu Space Motion Style Afro House Template",
+    seoTitle: "Mambo: Afro House Ableton Live Template (Super Flu Style, 122 BPM) | Steven Angel",
+    seoDescription:
+      "Super Flu Space Motion style Afro House Ableton Live project, Mambo. 122 BPM, 38 audio + 10 MIDI channels, fully mixed and mastered, no external plugins. For techno, deep house and Afro House producers.",
+    price: 19,
+    currency: "USD",
+    badge: null,
+    badgeColor: null,
+    genre: "Afro House",
+    daw: "Ableton Live",
+    bpm: 122,
+    musicalKey: null,
+    description:
+      "An Afro House Ableton Live template in the style of Super Flu's Space Motion. A great way to level up your production skills and look inside a pro project, fully mixed and mastered. Use the drum samples, presets and channel strips in your own productions. If you produce techno, deep house or Afro House, this template is for you.",
+    shortDescription: "Ableton · 38 audio + 10 MIDI · no external plugins",
+    keywords: [
+      "afro house ableton template",
+      "super flu style ableton template",
+      "afro house project file",
+      "deep house ableton template",
+      "afro house ableton live template",
+      "afro house production template",
+      "premium ableton templates",
+    ],
+    features: [
+      "Full Ableton Live project",
+      "38 audio channels + 10 MIDI channels",
+      "Drum samples, presets & channel strips to reuse",
+      "Fully mixed & mastered",
+      "No external plugins or VSTs",
+    ],
+    image: "/shop/super-flu-mambo-cover.webp",
+    previewVideoUrl: null,
+    audioUrl: "https://ghost-backend-production-adb6.up.railway.app/shop/media/audio/super-flu-mambo.mp3",
+    dropboxPath:
+      "/Ghost Tracks templates sample packs/Dl BandCamp/Super Flu Space Motion - Afro House - Mambo - 2022 Project.zip",
+    fileSize: "329 MB",
+    specs: {
+      daw: "Ableton Live",
+      includes: [
+        "Ableton project file (made in Live 10)",
+        "38 audio channels",
+        "10 MIDI channels",
+        "Full track render (WAV + MP3)",
+      ],
+      notes: [
+        "122 BPM",
+        "No external plugins or VSTs required",
+      ],
+    },
+    seoTags: [
+      "Afro House Template",
+      "Super Flu Style",
+      "Deep House",
+      "No Plugins",
+      "122 BPM",
+    ],
+  },
+
+  // ─────────────────────────────────────────────────────────
+  {
+    id: "arabian-nights",
+    slug: "melodic-techno-ableton-live-template-arabian-nights-124-bpm",
+    enabled: true,
+    type: "template",
+    name: "Arabian Nights",
+    headline: "Melodic Techno with World Music Elements",
+    seoTitle: "Arabian Nights: Melodic Techno Ableton Live Template (124 BPM) | Steven Angel",
+    seoDescription:
+      "Melodic Techno Ableton Live project with world music elements, Arabian Nights. 124 BPM, 19 audio + 12 MIDI channels, master chain with Ableton plugins only. Darbuka Sample Pack and presets folder included.",
+    price: 19,
+    currency: "USD",
+    badge: null,
+    badgeColor: null,
+    genre: "Melodic Techno",
+    daw: "Ableton Live",
+    bpm: 124,
+    musicalKey: null,
+    description:
+      "Melodic Techno meets world music. Dive into a club-ready, fully mixed and mastered track with unique elements and a high production value. The master chain uses Ableton plugins only, so you can reuse it on your own tracks. Our Darbuka Sample Pack is included for free (its loops are also used in the template), plus a folder with all the presets.",
+    shortDescription: "Ableton · 19 audio + 12 MIDI · Darbuka pack included",
+    keywords: [
+      "melodic techno ableton template",
+      "arabic melodic techno template",
+      "middle eastern techno ableton template",
+      "melodic techno project file",
+      "darbuka techno template",
+      "melodic techno ableton live template",
+      "premium ableton templates",
+    ],
+    features: [
+      "Full Ableton Live project",
+      "19 audio channels + 12 MIDI channels",
+      "Master chain: Ableton plugins only",
+      "Darbuka Sample Pack included",
+      "Presets folder",
+    ],
+    image: "/shop/arabian-nights-cover.webp",
+    previewVideoUrl: null,
+    audioUrl: "https://ghost-backend-production-adb6.up.railway.app/shop/media/audio/arabian-nights.mp3",
+    dropboxPath:
+      "/Ghost Tracks templates sample packs/Dl BandCamp/Arbian Night Melodic Techno Project by steven angel.zip",
+    fileSize: "333 MB",
+    specs: {
+      daw: "Ableton Live",
+      includes: [
+        "Ableton project file (made in Live 10)",
+        "19 audio channels",
+        "12 MIDI channels",
+        "Master chain (Ableton plugins only)",
+        "Darbuka Sample Pack",
+        "Presets folder",
+        "Full track render (WAV + MP3)",
+      ],
+      notes: [
+        "124 BPM",
+        "Plugins used on the tracks: Serum, Nexus, Korg Polysix, Alien 303, Kickstart, Polyverse Wider, Voxengo Audio Delay, Waves C1, Renaissance Compressor and S1 Imager",
+      ],
+    },
+    seoTags: [
+      "Melodic Techno Template",
+      "World Music",
+      "Darbuka",
+      "Arabic Techno",
+      "124 BPM",
+    ],
+  },
+
+  // ─────────────────────────────────────────────────────────
+  {
+    id: "drumcode-style",
+    slug: "techno-ableton-live-template-drumcode-style-128-bpm",
+    enabled: true,
+    type: "template",
+    name: "Drumcode Style",
+    headline: "Underground Techno Ableton Live Template",
+    seoTitle: "Drumcode Style Techno Ableton Live Template (128 BPM) | Steven Angel",
+    seoDescription:
+      "Drumcode style underground techno Ableton Live project. 128 BPM, 9 audio + 21 MIDI channels, fully mixed and mastered. Learn the kick, bass and hats behind the low, dark, powerful techno sound.",
+    price: 19,
+    currency: "USD",
+    badge: null,
+    badgeColor: null,
+    genre: "Techno",
+    daw: "Ableton Live",
+    bpm: 128,
+    musicalKey: null,
+    description:
+      "Love those underground sounds and the Drumcode vibe? This template will help you understand that low, dark but powerful techno sound. Check out the secret of the kick, the bass and the hats of this style. Keep it underground.",
+    shortDescription: "Ableton · 9 audio + 21 MIDI · playthrough video",
+    keywords: [
+      "techno ableton template",
+      "drumcode style ableton template",
+      "underground techno template",
+      "techno project file",
+      "dark techno ableton template",
+      "techno ableton live template",
+      "premium ableton templates",
+    ],
+    features: [
+      "Full Ableton Live project",
+      "9 audio channels + 21 MIDI channels",
+      "Fully mixed & mastered",
+      "Screen-recorded playthrough of the project",
+    ],
+    image: "/shop/drumcode-style-cover.webp",
+    previewVideoUrl: null,
+    audioUrl: "https://ghost-backend-production-adb6.up.railway.app/shop/media/audio/drumcode-style.mp3",
+    dropboxPath:
+      "/Ghost Tracks templates sample packs/Dl BandCamp/Drumcode Style Ableton Project by Steven Angel.rar",
+    fileSize: "646 MB",
+    specs: {
+      daw: "Ableton Live",
+      includes: [
+        "Ableton project file (made in Live 10)",
+        "9 audio channels",
+        "21 MIDI channels",
+        "Full track render (WAV + MP3)",
+        "Screen-recorded playthrough of the project (video)",
+      ],
+      notes: [
+        "128 BPM",
+        "Plugin used: Sylenth1",
+      ],
+    },
+    seoTags: [
+      "Techno Template",
+      "Drumcode Style",
+      "Underground Techno",
+      "Dark Techno",
+      "128 BPM",
+    ],
+  },
+
+  // ─────────────────────────────────────────────────────────
+  {
+    id: "michael-bibi-tech-house",
+    slug: "tech-house-ableton-live-template-michael-bibi-cloonee-style-126-bpm",
+    enabled: true,
+    type: "template",
+    name: "Michael Bibi Style Tech House",
+    headline: "Michael Bibi / Cloonee / Solid Grooves Style Tech House Template",
+    seoTitle: "Michael Bibi / Cloonee Style Tech House Ableton Live Template (126 BPM) | Steven Angel",
+    seoDescription:
+      "Michael Bibi / Cloonee / Solid Grooves style Tech House Ableton Live project. 126 BPM, 21 audio + 3 MIDI channels, fully mixed and mastered, no external plugins.",
+    price: 19,
+    currency: "USD",
+    badge: null,
+    badgeColor: null,
+    genre: "Tech House",
+    daw: "Ableton Live",
+    bpm: 126,
+    musicalKey: null,
+    description:
+      "A Michael Bibi / Cloonee / Solid Grooves style Tech House Ableton project. A great way to start your track from a perfectly mixed and mastered project and see the inside of a professionally produced track: learn the secrets of the drums, bass and synths of this style. Fully mixed and mastered and ready to go.",
+    shortDescription: "Ableton · 21 audio + 3 MIDI · no external plugins",
+    keywords: [
+      "tech house ableton template",
+      "michael bibi style ableton template",
+      "cloonee style ableton template",
+      "solid grooves style template",
+      "tech house project file",
+      "tech house ableton live template",
+      "premium ableton templates",
+    ],
+    features: [
+      "Full Ableton Live project",
+      "21 audio channels + 3 MIDI channels",
+      "Fully mixed & mastered",
+      "No external plugins or VSTs",
+    ],
+    image: "/shop/michael-bibi-tech-house-cover.webp",
+    previewVideoUrl: null,
+    audioUrl: "https://ghost-backend-production-adb6.up.railway.app/shop/media/audio/michael-bibi-tech-house.mp3",
+    dropboxPath:
+      "/Ghost Tracks templates sample packs/Dl BandCamp/Tec House - Clonee MIchel BiBi Style Project",
+    fileSize: "777 MB",
+    specs: {
+      daw: "Ableton Live",
+      includes: [
+        "Ableton project file (made in Live 10)",
+        "21 audio channels",
+        "3 MIDI channels",
+      ],
+      notes: [
+        "126 BPM",
+        "No external plugins or VSTs required",
+      ],
+    },
+    seoTags: [
+      "Tech House Template",
+      "Michael Bibi Style",
+      "Cloonee Style",
+      "Solid Grooves Style",
+      "126 BPM",
+    ],
+  },
+
+  // ─────────────────────────────────────────────────────────
+  {
+    id: "indie-dance-melodic-house",
+    slug: "indie-dance-melodic-house-ableton-live-template-hot-since-82-solomun-style-124-bpm",
+    enabled: true,
+    type: "template",
+    name: "Indie Dance / Melodic House",
+    headline: "Hot Since 82 / Solomun / Jamie Jones Style Template",
+    seoTitle: "Indie Dance / Melodic House Ableton Live Template (Hot Since 82 · Solomun Style) | Steven Angel",
+    seoDescription:
+      "Indie Dance / Melodic House Ableton Live project in the style of Hot Since 82, Solomun and Jamie Jones. 124 BPM, 19 audio + 7 MIDI channels, fully mixed and mastered, no external plugins.",
+    price: 19,
+    currency: "USD",
+    badge: null,
+    badgeColor: null,
+    genre: "Indie Dance / Melodic House",
+    daw: "Ableton Live",
+    bpm: 124,
+    musicalKey: null,
+    description:
+      "Want that clubby sound of Hot Since 82, Solomun and Jamie Jones? Check out this template, fully mixed and mastered. You can use the drums, bass, melodies and FX channels in your own productions. This Ableton template will be the key to improving your production skills.",
+    shortDescription: "Ableton · 19 audio + 7 MIDI · no external plugins",
+    keywords: [
+      "indie dance ableton template",
+      "melodic house ableton template",
+      "hot since 82 style ableton template",
+      "solomun style ableton template",
+      "jamie jones style ableton template",
+      "melodic house project file",
+      "indie dance ableton live template",
+      "premium ableton templates",
+    ],
+    features: [
+      "Full Ableton Live project",
+      "19 audio channels + 7 MIDI channels",
+      "Fully mixed & mastered",
+      "No external plugins or VSTs",
+    ],
+    image: "/shop/indie-dance-melodic-house-cover.webp",
+    previewVideoUrl: null,
+    audioUrl: "https://ghost-backend-production-adb6.up.railway.app/shop/media/audio/indie-dance-melodic-house.mp3",
+    dropboxPath:
+      "/Ghost Tracks templates sample packs/Dl BandCamp/Indie Dance 2021 Project",
+    fileSize: "460 MB",
+    specs: {
+      daw: "Ableton Live",
+      includes: [
+        "Ableton project file (made in Live 10)",
+        "19 audio channels",
+        "7 MIDI channels",
+        "Full track render (WAV + MP3)",
+      ],
+      notes: [
+        "124 BPM",
+        "No external plugins or VSTs required",
+      ],
+    },
+    seoTags: [
+      "Indie Dance Template",
+      "Melodic House Template",
+      "Hot Since 82 Style",
+      "Solomun Style",
+      "Jamie Jones Style",
+    ],
+  },
+
+  // ─────────────────────────────────────────────────────────
+  {
+    id: "psy-trance-starter-kits",
+    slug: "psy-trance-starter-kits-ableton-template-145-bpm",
+    enabled: true,
+    type: "template",
+    name: "Psy Trance Starter Kits",
+    headline: "5 Starter Kits + Ableton Template",
+    seoTitle: "Psy Trance Starter Kits: 5 Kits + Ableton Template (145 BPM) | Steven Angel",
+    seoDescription:
+      "5 psytrance starter kits (Offbeat, Running Man, Speed, African Queen, Cairo Psy) plus an Ableton Live template. 145 BPM, 39 loops in 24-bit WAV, fully mixed and mastered.",
+    price: 14,
+    currency: "USD",
+    badge: null,
+    badgeColor: null,
+    genre: "Psy Trance",
+    daw: "Ableton Live",
+    bpm: 145,
+    musicalKey: null,
+    description:
+      "Want to level up your psytrance production skills? This is the starter kit for you: 5 banging psytrance starter kits, fully mixed and mastered and ready to go. Offbeat, Running Man, Speed, African Queen and Cairo Psy, plus an Ableton template.",
+    shortDescription: "5 starter kits · 39 loops · Ableton template",
+    keywords: [
+      "psy trance sample pack",
+      "psytrance starter kit",
+      "psy trance ableton template",
+      "psytrance loops",
+      "offbeat psy bass loops",
+      "psy trance production kit",
+      "psytrance ableton project",
+    ],
+    features: [
+      "5 starter kits, 39 loops",
+      "Ableton Live template",
+      "Fully mixed & mastered",
+      "All WAV 24-bit",
+    ],
+    image: "/shop/psy-trance-starter-kits-cover.webp",
+    previewVideoUrl: null,
+    audioUrl: "https://ghost-backend-production-adb6.up.railway.app/shop/media/audio/psy-trance-starter-kits.mp3",
+    dropboxPath:
+      "/Ghost Tracks templates sample packs/Dl BandCamp/Psy Trance - 5 Starter Kits + Ableton Template By Steven Angel.zip",
+    fileSize: "103 MB",
+    specs: {
+      daw: "Ableton Live",
+      includes: [
+        "Ableton template (made in Live 10)",
+        "Offbeat kit",
+        "Running Man kit",
+        "Speed kit",
+        "African Queen kit",
+        "Cairo Psy kit",
+      ],
+      notes: [
+        "145 BPM",
+        "All loops WAV 24-bit",
+      ],
+    },
+    seoTags: [
+      "Psy Trance Kits",
+      "Psytrance Loops",
+      "Ableton Template",
+      "Starter Kits",
+      "145 BPM",
+    ],
+  },
+
+  // ─────────────────────────────────────────────────────────
+  {
+    id: "hard-techno-warrior",
+    slug: "hard-techno-sample-pack-way-of-the-warrior-wav",
+    enabled: true,
+    type: "template",
+    name: "Way of the Warrior",
+    headline: "Hard Techno Sample Pack",
+    seoTitle: "Way of the Warrior: Hard Techno Sample Pack (WAV) | Steven Angel",
+    seoDescription:
+      "Hard techno sample pack, Way of the Warrior: 10 drum loop kits, 30 bass, synth and extra loops, 60 one-shots. 141 WAV files, 24-bit, made for hard techno producers.",
+    price: 14,
+    currency: "USD",
+    badge: null,
+    badgeColor: null,
+    genre: "Hard Techno",
+    daw: "Sample Pack",
+    bpm: null,
+    musicalKey: null,
+    description:
+      "The way of the techno warrior goes through this sample pack. A tailor-made, one-of-a-kind pack where every sample and loop is usable and made specifically for the hard techno producer and artist. You won't use just a few samples and waste your money: you will use all of them.",
+    shortDescription: "141 WAV files · 10 drum kits + 30 loops + 60 one-shots",
+    keywords: [
+      "hard techno sample pack",
+      "hard techno loops",
+      "hard techno drum loops",
+      "hard techno kicks",
+      "techno one shots",
+      "industrial techno samples",
+      "hard techno wav samples",
+    ],
+    features: [
+      "141 WAV files, 24-bit",
+      "10 drum loop kits, split into layers",
+      "10 bass loops, 10 synth loops, 10 extra loops",
+      "60 one-shots: kick, snare, hi-hat, percussion, bass, synth",
+    ],
+    image: "/shop/hard-techno-warrior-cover.webp",
+    previewVideoUrl: null,
+    audioUrl: "https://ghost-backend-production-adb6.up.railway.app/shop/media/audio/hard-techno-warrior.mp3",
+    dropboxPath:
+      "/Ghost Tracks templates sample packs/Dl BandCamp/Hard_Techno_Sample__-_Way_of_the_Warrior.zip",
+    fileSize: "199 MB",
+    specs: {
+      includes: [
+        "10 drum loop kits (full, kick, no-kick, hi-hat and percussion layers)",
+        "10 bass loops",
+        "10 synth loops",
+        "10 extra loops",
+        "10 kick, 10 snare, 10 hi-hat, 10 percussion, 10 bass and 10 synth one-shots",
+      ],
+      notes: [
+        "All WAV 24-bit",
+        "Loops from 124 to 140 BPM",
+      ],
+    },
+    seoTags: [
+      "Hard Techno Samples",
+      "Techno Loops",
+      "Drum Loops",
+      "One-Shots",
+      "Sample Pack",
+    ],
+  },
+
   // ─────────────────────────────────────────────────────────
   // Batidor: Steven's own percussion sampler plugin. $7 (Steven, 18.10.2026).
   // Facts follow the VST PLUGIN BUILDER handoff ("BATIDOR - website info.md").
@@ -932,6 +1544,16 @@ export const SHOP_DISPLAY_ORDER = [
   "solomun-arabian",
   "darbuka-loops",
   "moog-loops-samples",
+  // Bandcamp products added 4.12.2026
+  "angels-fight-for-your-right",
+  "trumpet-love",
+  "super-flu-mambo",
+  "arabian-nights",
+  "drumcode-style",
+  "michael-bibi-tech-house",
+  "indie-dance-melodic-house",
+  "psy-trance-starter-kits",
+  "hard-techno-warrior",
 ];
 
 // Get products in display order

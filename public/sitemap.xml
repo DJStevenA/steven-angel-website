@@ -134,6 +134,61 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <!-- Bandcamp products added 2026-12-04 -->
+  <url>
+    <loc>https://steven-angel.com/shop/afro-house-ableton-live-template-the-angels-fight-for-your-right-124-bpm-gm</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://steven-angel.com/shop/afro-house-ableton-live-template-pablo-fierro-black-coffee-style-trumpet-love-120-bpm</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://steven-angel.com/shop/afro-house-ableton-live-template-super-flu-style-mambo-122-bpm</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://steven-angel.com/shop/melodic-techno-ableton-live-template-arabian-nights-124-bpm</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://steven-angel.com/shop/techno-ableton-live-template-drumcode-style-128-bpm</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://steven-angel.com/shop/tech-house-ableton-live-template-michael-bibi-cloonee-style-126-bpm</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://steven-angel.com/shop/indie-dance-melodic-house-ableton-live-template-hot-since-82-solomun-style-124-bpm</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://steven-angel.com/shop/psy-trance-starter-kits-ableton-template-145-bpm</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://steven-angel.com/shop/hard-techno-sample-pack-way-of-the-warrior-wav</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <!-- THE LAB — blog index + per-post pages (added 2026-05-17) -->
   <url>
     <loc>https://steven-angel.com/blog</loc>
