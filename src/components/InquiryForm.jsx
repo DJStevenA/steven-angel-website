@@ -29,6 +29,7 @@ export default function InquiryForm({
 }) {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
+  const [phone, setPhone] = useState(""); // Steven 17.12: so the WhatsApp bot can follow up; optional, an e-mail-only lead is answered by e-mail
   const [status, setStatus] = useState("idle"); // idle | sending | sent | error
   const [errMsg, setErrMsg] = useState("");
   const cardRef = useRef(null);
@@ -72,6 +73,7 @@ export default function InquiryForm({
         body: JSON.stringify({
           name: name.trim(),
           email: email.trim(),
+          phone: phone.trim() || undefined,
           source,
           productLine,
           autoMessage,
@@ -291,6 +293,17 @@ export default function InquiryForm({
                 disabled={status === "sending"}
                 style={input}
                 autoComplete="email"
+              />
+              <input
+                type="tel"
+                name="phone"
+                placeholder="WhatsApp number (optional)"
+                value={phone}
+                onChange={(e) => setPhone(e.target.value)}
+                disabled={status === "sending"}
+                style={input}
+                autoComplete="tel"
+                dir="ltr"
               />
 
               {/* Auto-message preview removed per Steven 2026-04-29 — autoMessage

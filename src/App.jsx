@@ -406,7 +406,7 @@ export default function App() {
               fetch("https://ghost-backend-production-adb6.up.railway.app/contact", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({ name: data.name, email: data.email, message: "Hi Steven, I'd love to connect about your services. Reaching out from steven-angel.com.", source: "home-contact" }),
+                body: JSON.stringify({ name: data.name, email: data.email, phone: data.phone || undefined, message: "Hi Steven, I'd love to connect about your services. Reaching out from steven-angel.com.", source: "home-contact" }),
                 signal: AbortSignal.timeout(15000),
               })
                 .then((r) => r.ok ? r.json() : Promise.reject(r))
@@ -432,6 +432,13 @@ export default function App() {
               type="email"
               placeholder="Your email"
               required
+              style={{ background: "#08080f", border: "1px solid #1a1a2e", borderRadius: 6, padding: "14px 16px", color: "#fff", fontFamily: "'DM Sans', 'DM Sans Fallback', sans-serif", fontSize: 14, outline: "none" }}
+            />
+            <input
+              name="phone"
+              type="tel"
+              placeholder="WhatsApp number (optional)"
+              autoComplete="tel"
               style={{ background: "#08080f", border: "1px solid #1a1a2e", borderRadius: 6, padding: "14px 16px", color: "#fff", fontFamily: "'DM Sans', 'DM Sans Fallback', sans-serif", fontSize: 14, outline: "none" }}
             />
             <button

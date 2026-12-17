@@ -767,6 +767,7 @@ export default function Lessons() {
                 {[
                   ["Your name", "name", "text", true],
                   ["Your email", "email", "email", true],
+                  ["WhatsApp number (optional)", "phone", "tel", false],
                 ].map(([placeholder, name, type, req]) => (
                   <input key={name} name={name} type={type} placeholder={placeholder} required={req}
                     style={{ background: "#08080f", border: "1px solid #1a1a2e", borderRadius: 6, padding: "14px 16px", color: "#fff", fontFamily: "'DM Sans', 'DM Sans Fallback', sans-serif", fontSize: 14, outline: "none" }} />

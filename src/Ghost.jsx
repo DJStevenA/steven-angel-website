@@ -1341,6 +1341,7 @@ function GhostPage() {
                 {[
                   ["Your name", "name", "text", true],
                   ["Your email", "email", "email", true],
+                  ["WhatsApp number (optional)", "phone", "tel", false],
                 ].map(([placeholder, name, type, isRequired]) => (
                   <input
                     key={name}
