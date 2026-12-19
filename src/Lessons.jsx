@@ -777,7 +777,7 @@ export default function Lessons() {
                 <button type="submit" style={{ ...outlineBtn(CYAN, SHADOW_CYAN), justifyContent: "center", fontSize: 15, width: "100%" }}>
                   Send Message
                 </button>
-                {formStatus === "sent" && <div style={{ color: "#4CAF50", fontSize: 13, textAlign: "center" }} dir="rtl">הפרטים התקבלו, ונחזור אליך בהקדם.</div>}
+                {formStatus === "sent" && <div style={{ color: "#4CAF50", fontSize: 13, textAlign: "center" }}>Message sent! I'll get back to you within 24 hours.</div>}
                 {formStatus === "error" && <div style={{ color: "#ff6b6b", fontSize: 13, textAlign: "center" }}>Something went wrong. Please try WhatsApp instead.</div>}
               </form>
 
