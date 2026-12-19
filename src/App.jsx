@@ -6,6 +6,7 @@ import Nav from "./Nav.jsx";
 import { trackWhatsAppLead } from "./lib/analytics/events";
 import { usePageView, useScrollDepth, useTimeOnPage } from "./lib/analytics/hooks";
 import { Reveal } from "./lib/useReveal.jsx";
+import { sendSiteLead } from "./lib/siteLead";
 
 const BACKEND = "https://ghost-backend-production-adb6.up.railway.app";
 
@@ -411,6 +412,7 @@ export default function App() {
               })
                 .then((r) => r.ok ? r.json() : Promise.reject(r))
                 .then(() => {
+                  sendSiteLead({ form: "home-contact", name: data.name, phone: data.phone, email: data.email });
                   if (btn) { btn.textContent = "Thanks! I'll be in touch."; btn.style.background = cyan; btn.style.color = "#000"; }
                   form.reset();
                 })

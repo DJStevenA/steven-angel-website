@@ -13,6 +13,7 @@
  */
 import React, { useState, useEffect, useRef } from "react";
 import { trackLeadFormSubmit } from "../lib/analytics/events";
+import { sendSiteLead, inquiryRouting } from "../lib/siteLead";
 
 const CYAN = "#00E5FF";
 const BG = "#04040f";
@@ -87,6 +88,7 @@ export default function InquiryForm({
       // Pass email to enable Enhanced Conversions match against the ad-clicker's
       // signed-in Google account. Email is captured before setEmail("") below.
       trackLeadFormSubmit(productLine, source, undefined, email);
+      sendSiteLead({ ...inquiryRouting(productLine), name: name.trim(), phone, email: email.trim() });
       setStatus("sent");
       setName("");
       setEmail("");

@@ -13,6 +13,7 @@ import Footer from "./Footer.jsx";
 import TrackPlayer from "./components/TrackPlayer";
 import { trackWhatsAppLead } from "./lib/analytics/events";
 import { usePageView, useScrollDepth, useTimeOnPage } from "./lib/analytics/hooks";
+import { sendSiteLead } from "./lib/siteLead";
 
 const CYAN = "#00E5FF";
 const PURPLE = "#BB86FC";
@@ -747,6 +748,7 @@ export default function Lessons() {
                     .then((r) => r.json())
                     .then((d) => {
                       if (d.success) {
+                        sendSiteLead({ form: "lessons-contact", business: "drop", interest: "production", name: data.name, phone: data.phone, email: data.email, message: data.message });
                         setFormStatus("sent");
                         form.reset();
                         if (window.clarity) {

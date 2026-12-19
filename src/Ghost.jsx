@@ -6,6 +6,7 @@ import GhostDiscountPopup from "./GhostDiscountPopup.jsx";
 import InquiryForm from "./components/InquiryForm.jsx";
 import { trackWhatsAppLead, trackLeadFormSubmit } from "./lib/analytics/events";
 import { usePageView, useScrollDepth, useTimeOnPage } from "./lib/analytics/hooks";
+import { sendSiteLead } from "./lib/siteLead";
 
 /* ─── Color Constants ─── */
 const CYAN = "#00E5FF";
@@ -1307,6 +1308,7 @@ function GhostPage() {
                     .then((r) => r.json())
                     .then((d) => {
                       if (d.success) {
+                        sendSiteLead({ form: "ghost-contact", business: "music-production", interest: "ghost", name: data.name, phone: data.phone, email: data.email, message: data.message });
                         alert("Message sent! I'll get back to you within 24 hours.");
                         form.reset();
                         if (window.clarity) {
