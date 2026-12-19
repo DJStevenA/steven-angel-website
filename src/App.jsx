@@ -411,7 +411,7 @@ export default function App() {
               })
                 .then((r) => r.ok ? r.json() : Promise.reject(r))
                 .then(() => {
-                  if (btn) { btn.textContent = "Thanks! I'll be in touch."; btn.style.background = cyan; btn.style.color = "#000"; }
+                  if (btn) { btn.textContent = "הפרטים התקבלו, ונחזור אליך בהקדם."; btn.dir = "rtl"; /* Steven 19.12: confirmation in Hebrew */ btn.style.background = cyan; btn.style.color = "#000"; }
                   form.reset();
                 })
                 .catch(() => {

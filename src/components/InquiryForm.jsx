@@ -320,9 +320,10 @@ export default function InquiryForm({
         ) : (
           <div style={successWrap}>
             <div style={checkCircle}>✓</div>
-            <h3 style={{ ...heading, fontSize: 24, marginBottom: 8 }}>Sent.</h3>
-            <p style={{ ...subText, marginBottom: 0 }}>
-              Steven will reply within 24 hours.
+            {/* Steven 19.12: confirmation in Hebrew */}
+            <h3 style={{ ...heading, fontSize: 24, marginBottom: 8 }} dir="rtl">הפרטים התקבלו</h3>
+            <p style={{ ...subText, marginBottom: 0 }} dir="rtl">
+              ונחזור אליך בהקדם.
             </p>
             <a
               href={WHATSAPP_URL}
